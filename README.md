@@ -6,7 +6,7 @@ Clients don't need the mod installed.
 ## Usage
 
 ```
-/gamerule elytra-rocket-gamerule:allow_elytra_rocket_boosting false
+/gamerule allow_elytra_rocket_boosting false
 ```
 
 Defaults to `true` (vanilla behaviour). While it's `false`, players trying to boost with a rocket while gliding
