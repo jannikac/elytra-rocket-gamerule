@@ -47,5 +47,5 @@ Run `release.sh` on the branch of the Minecraft version you want to release:
 ```
 
 This bumps `mod_version` to `1.0.0+mc<minecraft_version>`, commits, tags `v1.0.0+mc<minecraft_version>` and pushes.
-Pushing the tag triggers `build-and-release.yml`, which builds the jar, attaches it to a GitHub release, and
-publishes it to Modrinth.
+Pushing the tag triggers `build-and-release.yml`, which builds the jar and attaches it to a GitHub
+release.
