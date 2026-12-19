@@ -3,7 +3,7 @@
 	"id": "elytra-rocket-gamerule",
 	"version": "${version}",
 	"name": "Elytra Rocket Gamerule",
-	"description": "Adds the elytra-rocket-gamerule:allow_elytra_rocket_boosting gamerule to disable boosting elytra flight with firework rockets.",
+	"description": "Adds the allow_elytra_rocket_boosting gamerule to disable boosting elytra flight with firework rockets.",
 	"authors": [
 		"jannikac"
 	],
