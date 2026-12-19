@@ -49,9 +49,3 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           files: build/libs/elytra-rocket-gamerule-${{ env.JAR_VERSION }}.jar
-
-      - name: Push to modrinth
-        uses: Kir-Antipov/mc-publish@v3.3
-        with:
-          modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
-          modrinth-id: TODO # set to the Modrinth project id once the project exists
